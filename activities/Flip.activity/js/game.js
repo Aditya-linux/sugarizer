@@ -130,6 +130,7 @@ function Game(stage,xocolor,doc,datastore,activity,sizepalette){
 	//Solve
 
 	this.solve = function(){
+		if (this.isgameOver){ return; }
 		if (this.stack.length == 0){
 			return;
 		} else {
