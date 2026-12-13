@@ -169,6 +169,7 @@ function Game(stage,xocolor,doc,datastore,activity,sizepalette){
 	//Save
 
 	this.stop = function(){
+		this.checkNewGame();
 		//store stack, dots, startgridwidth, startgridheight
 		var arr = {};
 		arr.stack = this.stack;
